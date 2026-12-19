@@ -1,0 +1,11 @@
+# bytetrack_custom.yaml
+tracker_type: bytetrack
+
+
+
+track_high_thresh: 0.6      # confianza mínima para track nuevo
+track_low_thresh: 0.1       # umbral bajo para tracks existentes
+new_track_thresh: 0.7       # confianza para crear ID nuevo
+track_buffer: 90            # frames que espera antes de eliminar un ID perdido
+match_thresh: 0.85  
+fuse_score: True         # qué tan parecido debe ser para reasignar mismo ID
