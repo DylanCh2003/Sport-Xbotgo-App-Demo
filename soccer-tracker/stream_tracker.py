@@ -8,7 +8,7 @@ import os
 import time
 
 # ── Configuración ──────────────────────────────────────────
-STREAM_URL    = "https://cloud.xbotgo.net/api/core/api/live/room/user/task/play/US/2070694439404511232"
+STREAM_URL    = ""
 OUTPUT_DIR    = "stream_output"
 CONFIANZA     = 0.4
 CANCHA_M_X    = 105.0
